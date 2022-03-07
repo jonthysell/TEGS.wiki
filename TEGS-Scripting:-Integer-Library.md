@@ -1,4 +1,4 @@
-The Integer library provides constants and methods relevant to the Integer integer type.
+The Integer library provides constants and methods relevant to the Integer numeric type.
 
 # Constants
 
