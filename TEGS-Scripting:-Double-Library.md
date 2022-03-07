@@ -1,4 +1,4 @@
-The `Double` library provides constants and methods relevant to the Double real-number type.
+The Double library provides constants and methods relevant to the Double real-number type.
 
 # Constants
 
