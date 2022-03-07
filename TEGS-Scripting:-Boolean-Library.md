@@ -1,4 +1,4 @@
-The `Boolean` library provides constants and methods relevant to the `bool` boolean type.
+The `Boolean` library provides constants and methods relevant to the Boolean type.
 
 # Constants
 
