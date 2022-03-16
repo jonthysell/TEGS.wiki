@@ -12,25 +12,43 @@ The Math library provides constants and functions relevant to trigonometric, log
 
 ## Abs
 
-Returns the number of characters in the given [String](TEGS-Scripting-Language#14-strings).
+Returns the absolute value of a number.
 
-### String.Length(String)
+### Math.Abs(Integer)
 
 ```js
-Integer String.Length(String str)
+Integer Math.Abs(Integer value)
 ```
 
 **Parameters**
 
-`str` [String](TEGS-Scripting-Language#14-strings)
+`value` [Integer](TEGS-Scripting-Language#12-integers)
 
-The given [String](TEGS-Scripting-Language#14-strings).
+A number.
 
 **Returns**
 
 [Integer](TEGS-Scripting-Language#12-integers)
 
-The number of characters in the given [String](TEGS-Scripting-Language#14-strings).
+The absolute value of the given number.
+
+### Math.Abs(Double)
+
+```js
+Double Math.Abs(Double value)
+```
+
+**Parameters**
+
+`value` [Double](TEGS-Scripting-Language#13-doubles)
+
+A number.
+
+**Returns**
+
+[Double](TEGS-Scripting-Language#13-doubles)
+
+The absolute value of the given number.
 
 ## Acos
 
