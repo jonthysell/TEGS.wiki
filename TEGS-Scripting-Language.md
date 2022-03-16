@@ -30,6 +30,6 @@ Internally TEGS uses a [C# double](https://docs.microsoft.com/en-us/dotnet/cshar
 
 ## 1.4 Strings
 
-A *String* is a text type that represents a sequence of zero or more Unicode characters.
+A *String* is a textual type that represents a sequence of zero or more Unicode characters.
 
 Internally TEGS uses a [C# string](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/reference-types#the-string-type).
