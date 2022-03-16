@@ -8,11 +8,13 @@ The String library provides constants and functions relevant to the [String](TEG
 
 # Functions
 
-## String.Length
+## Length
 
 Gets the number of characters in the given [String](TEGS-Scripting-Language#14-strings).
 
-`String.Length(String str)`
+**Signature**
+
+`Integer String.Length(String str)`
 
 **Parameters**
 
