@@ -8,19 +8,25 @@ The language is loosely based on C# to make it relatively easy to convert graphs
 
 # 1. Data Types
 
-There are four data types available to Graph authors:
+There are four data types available:
 
 ## 1.1 Booleans
 
-A *Boolean* represents a `true` or `false` value.
+A *Boolean* is boolean type that represents either a `true` or a `false` value.
+
+Internally it is stored as a [C# bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool).
 
 ## 1.2 Integers
 
-An *Integer* represents a 32-bit integral value.
+An *Integer* is an integral numeric type that represents an integer, or whole, number from `-2,147,483,648` to `2,147,483,647`.
+
+Internally it is stored as a [C# int](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types).
 
 ## 1.3 Doubles
 
-A *Double* represents a 32-bit floating-point number.
+A *Double* is a floating-point numeric type that represents a real, or fractional, number from `±5.0 × 10−324` to `±1.7 × 10308`.
+
+Internally it is stored as a [C# double](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/floating-point-numeric-types).
 
 ## 1.4 Strings
 
