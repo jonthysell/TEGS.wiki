@@ -1,16 +1,16 @@
-The String library provides constants and methods relevant to the String type.
+The String library provides constants and methods relevant to the [String](TEGS-Scripting-Language#14-strings) textual type.
 
-# Constants
+# 1. Constants
 
 | Name | Full Name | Type | Value | Description |
 |:-----|:----------|:-----|:------|:------------|
-| Empty | `String.Empty` | String | `""` | The empty String. |
+| Empty | `String.Empty` | [String](TEGS-Scripting-Language#14-strings) | `""` | The empty [String](TEGS-Scripting-Language#14-strings). |
 
-# Methods
+# 2. Methods
 
 ## String.Length
 
-Gets the number of characters in the given String.
+Gets the number of characters in the given [String](TEGS-Scripting-Language#14-strings).
 
 `String.Length(String str)`
 
@@ -18,10 +18,10 @@ Gets the number of characters in the given String.
 
 | Name | Type | Description |
 |:-----|:-----|:------------|
-| `str` | String | The given String. |
+| `str` | [String](TEGS-Scripting-Language#14-strings) | The given [String](TEGS-Scripting-Language#14-strings). |
 
 ### Returns
 
 | Type | Description |
 |:-----|:------------|
-| Integer | The number of characters. |
+| [Integer](TEGS-Scripting-Language#12-integers) | The number of characters. |
