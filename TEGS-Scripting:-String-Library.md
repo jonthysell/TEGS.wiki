@@ -1,4 +1,4 @@
-The String library provides constants and Functions relevant to the [String](TEGS-Scripting-Language#14-strings) textual type.
+The String library provides constants and functions relevant to the [String](TEGS-Scripting-Language#14-strings) type.
 
 # Constants
 
