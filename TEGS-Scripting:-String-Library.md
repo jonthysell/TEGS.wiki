@@ -1,4 +1,4 @@
-The String library provides constants and methods relevant to the [String](TEGS-Scripting-Language#14-strings) textual type.
+The String library provides constants and Functions relevant to the [String](TEGS-Scripting-Language#14-strings) textual type.
 
 # Constants
 
@@ -6,7 +6,7 @@ The String library provides constants and methods relevant to the [String](TEGS-
 |:-----|:----------|:-----|:------|:------------|
 | Empty | `String.Empty` | [String](TEGS-Scripting-Language#14-strings) | `""` | The empty [String](TEGS-Scripting-Language#14-strings). |
 
-# Methods
+# Functions
 
 ## String.Length
 
