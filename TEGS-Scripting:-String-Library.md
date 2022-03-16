@@ -8,7 +8,7 @@ The String library provides constants and methods relevant to the [String](TEGS-
 
 # 2. Methods
 
-## String.Length
+## 2.1 String.Length
 
 Gets the number of characters in the given [String](TEGS-Scripting-Language#14-strings).
 
