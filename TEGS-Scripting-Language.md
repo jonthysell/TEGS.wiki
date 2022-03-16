@@ -14,20 +14,22 @@ There are four data types available:
 
 A *Boolean* is boolean type that represents either a `true` or a `false` value.
 
-Internally it is stored as a [C# bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool).
+Internally TEGS uses a [C# bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool).
 
 ## 1.2 Integers
 
-An *Integer* is an integral numeric type that represents an integer, or whole, number from `-2,147,483,648` to `2,147,483,647`.
+An *Integer* is an integral numeric type that represents an integer, or whole, number from -2,147,483,648 to 2,147,483,647.
 
-Internally it is stored as a [C# int](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types).
+Internally TEGS uses a [C# int](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types).
 
 ## 1.3 Doubles
 
-A *Double* is a floating-point numeric type that represents a real, or fractional, number from `±5.0 × 10−324` to `±1.7 × 10308`.
+A *Double* is a floating-point numeric type that represents a real, or fractional, number from ±5.0 × 10<sup>−324</sup> to ±1.7 × 10<sup>308</sup>.
 
-Internally it is stored as a [C# double](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/floating-point-numeric-types).
+Internally TEGS uses a [C# double](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/floating-point-numeric-types).
 
 ## 1.4 Strings
 
-A *String* represents an array of UTF-16 characters.
+A *String* is a text type that represents a sequence of zero or more Unicode characters.
+
+Internally TEGS uses a [C# string](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/reference-types#the-string-type).
