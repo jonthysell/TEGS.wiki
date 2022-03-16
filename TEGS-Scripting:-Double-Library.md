@@ -1,4 +1,4 @@
-The Double library provides constants and methods relevant to the [Double](TEGS-Scripting-Language#13-doubles) numeric type.
+The Double library provides constants and functions relevant to the [Double](TEGS-Scripting-Language#13-doubles) numeric type.
 
 # Constants
 
@@ -11,6 +11,6 @@ The Double library provides constants and methods relevant to the [Double](TEGS-
 | NegativeInfinity | `Double.NegativeInfinity` | [Double](TEGS-Scripting-Language#13-doubles) | `-∞` | Negative infinity. |
 | PositiveInfinity | `Double.PositiveInfinity` | [Double](TEGS-Scripting-Language#13-doubles) | `∞` | Positive infinity. |
 
-# Methods
+# Functions
 
 N/A
