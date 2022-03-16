@@ -1,4 +1,4 @@
-The Integer library provides constants and functions relevant to the [Integer](TEGS-Scripting-Language#12-integers) numeric type.
+The Integer library provides constants and functions relevant to the [Integer](TEGS-Scripting-Language#12-integers) type.
 
 # Constants
 
