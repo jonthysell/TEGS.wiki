@@ -1,12 +1,12 @@
 The Boolean library provides constants and methods relevant to the Boolean type.
 
-# Constants
+# 1. Constants
 
 | Name | Full Name | Type | Value | Description |
 |:-----|:----------|:-----|:------|:------------|
 | TrueString | `Boolean.TrueString` | String | `"True"` | String value of a `true` Boolean value. |
 | FalseString | `Boolean.FalseString` | String | `"False"` | String value of a `false` Boolean value. |
 
-# Methods
+# 2. Methods
 
 N/A
