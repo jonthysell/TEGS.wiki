@@ -15,12 +15,12 @@ Returns the number of characters in the given [String](TEGS-Scripting-Language#1
 ### String.Length(String)
 
 ```js
-Integer String.Length(String str)
+Integer String.Length(String value)
 ```
 
 **Parameters**
 
-`str` [String](TEGS-Scripting-Language#14-strings)
+`value` [String](TEGS-Scripting-Language#14-strings)
 
 The given [String](TEGS-Scripting-Language#14-strings).
 
