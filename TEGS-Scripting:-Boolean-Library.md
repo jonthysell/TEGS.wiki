@@ -1,4 +1,4 @@
-The Boolean library provides constants and methods relevant to the [Boolean](./TEGS-Scripting-Language#11-booleans) type.
+The Boolean library provides constants and methods relevant to the [Boolean](TEGS-Scripting-Language#11-booleans) type.
 
 # 1. Constants
 
