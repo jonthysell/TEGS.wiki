@@ -12,18 +12,20 @@ The String library provides constants and functions relevant to the [String](TEG
 
 Returns the number of characters in the given [String](TEGS-Scripting-Language#14-strings).
 
-**Signature**
+### String.Length(String)
 
-`Integer String.Length(String str)`
+```js
+Integer String.Length(String str)
+```
 
 **Parameters**
 
-| Name | Type | Description |
-|:-----|:-----|:------------|
-| `str` | [String](TEGS-Scripting-Language#14-strings) | The given [String](TEGS-Scripting-Language#14-strings). |
+`str` [String](TEGS-Scripting-Language#14-strings)
+
+The given [String](TEGS-Scripting-Language#14-strings).
 
 **Returns**
 
-| Type | Description |
-|:-----|:------------|
-| [Integer](TEGS-Scripting-Language#12-integers) | The number of characters. |
+[Integer](TEGS-Scripting-Language#12-integers)
+
+The number of characters in the given [String](TEGS-Scripting-Language#14-strings).
