@@ -1,4 +1,4 @@
-The Double library provides constants and functions relevant to the [Double](TEGS-Scripting-Language#13-doubles) numeric type.
+The Double library provides constants and functions relevant to the [Double](TEGS-Scripting-Language#13-doubles) type.
 
 # Constants
 
