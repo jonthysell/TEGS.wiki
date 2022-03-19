@@ -4,7 +4,7 @@ The String library provides constants and functions relevant to the [String](TEG
 
 | Name | Full Name | Type | Value | Description |
 |:-----|:----------|:-----|:------|:------------|
-| Empty | `String.Empty` | [String](TEGS-Scripting-Language#14-strings) | `""` | The empty [String](TEGS-Scripting-Language#14-strings). |
+| <a name="Empty" />Empty | `String.Empty` | [String](TEGS-Scripting-Language#14-strings) | `""` | The empty [String](TEGS-Scripting-Language#14-strings). |
 
 # Functions
 
