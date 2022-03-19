@@ -12,7 +12,7 @@ The Math library provides constants and functions relevant to trigonometric, log
 
 ## Abs
 
-Returns the absolute value of a number.
+Returns the absolute value of a specified number.
 
 ### Math.Abs(Integer)
 
@@ -30,7 +30,7 @@ A number.
 
 [Integer](TEGS-Scripting-Language#12-integers)
 
-The absolute value of the given number.
+The absolute value of the specified number.
 
 ### Math.Abs(Double)
 
@@ -48,7 +48,7 @@ A number.
 
 [Double](TEGS-Scripting-Language#13-doubles)
 
-The absolute value of the given number.
+The absolute value of the specified number.
 
 ## Acos
 
