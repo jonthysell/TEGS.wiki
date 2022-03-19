@@ -80,11 +80,11 @@ The specified value.
 
 [Boolean](TEGS-Scripting-Language#11-booleans)
 
-`true` if `value` equals [Boolean.TrueString](TEGS-Scripting:-Boolean-Library#TrueString), or `false` if value equals [Boolean.FalseString](TEGS-Scripting:-Boolean-Library#FalseString).
+`true` if `value` equals [Boolean.TrueString](./TEGS-Scripting:-Boolean-Library#TrueString), or `false` if value equals [Boolean.FalseString](./TEGS-Scripting:-Boolean-Library#FalseString).
 
 **Exceptions**
 
-`value` is not equal to [Boolean.TrueString](TEGS-Scripting:-Boolean-Library#TrueString) or [Boolean.FalseString](TEGS-Scripting:-Boolean-Library#FalseString).
+`value` is not equal to [Boolean.TrueString](./TEGS-Scripting:-Boolean-Library#TrueString) or [Boolean.FalseString](./TEGS-Scripting:-Boolean-Library#FalseString).
 
 ## ToDouble
 
