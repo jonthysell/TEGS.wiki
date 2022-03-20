@@ -94,6 +94,10 @@ TODO
 
 TODO
 
+## Clamp
+
+TODO
+
 ## CopySign
 
 TODO
@@ -111,6 +115,10 @@ TODO
 TODO
 
 ## Floor
+
+TODO
+
+## FusedMultiplyAdd
 
 TODO
 
